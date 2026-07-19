@@ -1,151 +1,132 @@
-# lionel-martinez-performance-analysis.
 # ⚽ Lionel Martinez Performance Analysis – FIFA World Cup 2026
 
 ## 📌 Project Overview
 
-This project analyzes the match-by-match performance of **Lionel Martinez** during the **FIFA World Cup 2026** using Python for data analysis and visualization. The objective is to uncover performance trends, consistency, and key contributions through exploratory data analysis (EDA).
+This project analyzes the match-by-match performance of **Lionel Martinez** during the **FIFA World Cup 2026** using **Python, Pandas, NumPy, and Matplotlib**.
 
-The project demonstrates data cleaning, filtering, statistical analysis, and data visualization techniques using Pandas, Matplotlib, and Seaborn.
+The objective of this project is to explore the player's overall performance, analyze important football metrics, create professional dashboards, and derive meaningful insights using Exploratory Data Analysis (EDA).
 
 ---
 
 ## 🎯 Objectives
 
-* Analyze Lionel Martinez's performance throughout the tournament.
-* Measure consistency across multiple matches.
-* Evaluate attacking and passing contributions.
-* Compare performance against different opponents.
-* Present insights through meaningful visualizations.
+- Perform data cleaning and exploration.
+- Understand player performance using statistical analysis.
+- Visualize key performance metrics.
+- Build an interactive-style dashboard using Matplotlib.
+- Analyze relationships between numerical features using a correlation heatmap.
+- Interpret findings through data-driven insights.
+
+---
+
+## 🛠 Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Jupyter Notebook
 
 ---
 
 ## 📂 Dataset
 
-* **Dataset:** FIFA World Cup 2026 Player Performance Dataset
-* **Format:** CSV
-* **Rows:** 54,600+
-* **Columns:** 75
+The dataset contains detailed FIFA World Cup 2026 player statistics, including:
+
+- Player Information
+- Match Details
+- Minutes Played
+- Passing Statistics
+- Offensive Contribution
+- Defensive Contribution
+- Pass Accuracy
+- Creativity Score
+- Consistency Score
+- Pressure Resistance
+- Possession Impact
+- Distance Covered
+- Clutch Performance Score
+- and several additional performance metrics.
 
 ---
 
-## 🛠️ Technologies Used
+# 📊 Exploratory Data Analysis
 
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Jupyter Notebook
+The notebook includes:
 
----
-
-## 📊 Analysis Performed
-
-The project includes the following analyses:
-
-* Minutes Played per Match
-* Goals Scored Against Each Opponent
-* Assists per Match
-* Successful Passes
-* Passing Accuracy
-* Shots on Target
-* Dribbles Completed
-* Key Passes
-* Distance Covered
-* Discipline Analysis (Yellow/Red Cards)
-* Correlation Heatmap of Performance Metrics
-* Best Match Performance
-* Overall Performance Summary
+- Data Loading
+- Dataset Information
+- Missing Value Analysis
+- Duplicate Value Analysis
+- Identification of Numerical and Categorical Features
+- Statistical Summary
+- Correlation Analysis
 
 ---
 
-## 📈 Visualizations
+# 📈 Dashboard 1 – Performance Overview
 
-* Line Charts
-* Bar Charts
-* Pie Charts
-* Heatmap
-* Dashboard
+The first dashboard summarizes Lionel Martinez's overall performance using six visualizations:
 
----
+- Minutes Played Against Each Opponent
+- Passing Efficiency
+- Offensive Contribution
+- Defensive Contribution
+- Pass Accuracy Distribution
+- Consistency Score Distribution
 
-## 📁 Project Structure
-
-```text
-Lionel-Martinez-Performance-Analysis/
-│
-├── data/
-│   └── fifa_world_cup_2026_player_performance.csv
-│
-├── images/
-│   ├── minutes_played.png
-│   ├── goals.png
-│   ├── assists.png
-│   ├── pass_accuracy.png
-│   ├── successful_passes.png
-│   ├── shots_on_target.png
-│   ├── dribbles.png
-│   ├── heatmap.png
-│   └── dashboard.png
-│
-├── Lionel_Martinez_Analysis.ipynb
-├── README.md
-└── requirements.txt
-```
+*(Add your Performance Dashboard image here.)*
 
 ---
 
-## 🚀 How to Run
+# 🔥 Dashboard 2 – Correlation Analysis
 
-1. Clone this repository.
+The second dashboard presents a correlation heatmap to study relationships between important numerical performance metrics.
 
-```bash
-git clone https://github.com/your-username/Lionel-Martinez-Performance-Analysis.git
-```
+The heatmap includes:
 
-2. Navigate to the project folder.
+- Pressure Resistance
+- Possession Impact
+- Creativity Score
+- Consistency Score
+- Clutch Performance Score
+- Pass Accuracy
+- Distance Covered
 
-```bash
-cd Lionel-Martinez-Performance-Analysis
-```
-
-3. Install the required libraries.
-
-```bash
-pip install pandas numpy matplotlib seaborn
-```
-
-4. Open the Jupyter Notebook and run all cells.
+*(Add your Correlation Dashboard image here.)*
 
 ---
 
-## 📌 Key Insights
+# 📌 Key Insights
 
-* Identified Lionel Martinez's consistency across matches.
-* Evaluated his attacking contributions through goals and assists.
-* Analyzed passing efficiency and ball distribution.
-* Compared performances against different opponents.
-* Highlighted standout matches and overall tournament impact.
+- Possession Impact and Distance Covered show a strong positive correlation (0.77), suggesting that greater movement on the field is associated with higher influence on ball possession.
 
----
+- Consistency Score has a weak-to-moderate positive relationship with Pass Accuracy and Distance Covered.
 
-## 🎯 Learning Outcomes
+- Creativity Score has only weak relationships with the remaining metrics, indicating that creativity is relatively independent of the other measured performance indicators.
 
-Through this project, I practiced:
+- Pass Accuracy has a weak negative correlation with Distance Covered, showing that covering more distance does not necessarily improve passing accuracy.
 
-* Data Cleaning
-* Exploratory Data Analysis (EDA)
-* Data Filtering
-* Statistical Summarization
-* Data Visualization
-* Dashboard Creation
-* Drawing Insights from Real-World Data
+- Overall, most performance metrics display weak correlations, suggesting that each metric captures a different aspect of Lionel Martinez's performance.
 
 ---
 
-## 📷 Dashboard Preview
+# 📷 Project Output
 
-> Add a screenshot of your final dashboard here after completing the project.
+## Performance Dashboard
+![Performance Dashboard](images/performance_dashboard.png)
+---
+
+## Correlation Dashboard
+
+![Correlation Dashboard](images/correlation_dashboard.png)
+---
+
+# 📚 Conclusion
+
+This project demonstrates a complete beginner-friendly data analysis workflow, including data exploration, visualization, dashboard creation, and interpretation of results.
+
+The dashboards provide a clear overview of Lionel Martinez's performances while the correlation analysis highlights important relationships between different football performance metrics.
 
 ---
 
@@ -153,8 +134,5 @@ Through this project, I practiced:
 
 **Earanki Sai Rajesh**
 
-* GitHub: https://github.com/esairajesh2-droid
-
----
-
-## ⭐ If you found this project helpful, consider giving it a star!
+GitHub:
+https://github.com/esairajesh2-droid
